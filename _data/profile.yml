@@ -3,8 +3,8 @@ secondary_name: ""
 navbar_name: "Rokon"
 
 positions:
-- name: PhD Student in Computer Science
-- name: Louisiana State University
+  - name: PhD Student in Computer Science
+  - name: Louisiana State University
 
 email: "mreza3@lsu.edu"
 # cv_link: /assets/files/Reza_CV.pdf
@@ -20,19 +20,17 @@ short_bio: >-
   <p>
     This is Rokon. I am a Computer Science PhD student at <a href="https://www.lsu.edu/" target="_blank">Louisiana State University</a>,
     advised by <a href="https://www.lsu.edu/eng/cse/people/faculty/anaraky.php" target="_blank">Dr. Reza Anaraky</a> in the <a href="https://actlab.cse.lsu.edu/" target="_blank">ACT Lab</a>.
-    My research lies at the intersection of <strong>Human-Computer Interaction (HCI)</strong>,
+    My research lies at the intersection of <strong>LLM</strong>,
     <strong>Human-AI Interaction</strong>, and <strong>Privacy</strong>, with a current focus on
-    quantifying the cognitive burden of UI dark patterns on older adults using EEG.
+    simulating human behavior, reasoning, and attitude through LLM agents.
   </p>
   <p>
     Previously, I was an R&D Software Engineer at
     <a href="https://frontiersemi.com/" target="_blank">Frontier Semiconductor</a> (Milpitas, CA),
     where I built CUDA-accelerated metrology software shipped to TSMC, Intel, SK Hynix, and Texas Instruments.
-    I earned my B.Sc. in CSE from the
-    <a href="https://mist.ac.bd/" target="_blank">Military Institute of Science and Technology (MIST)</a> in Dhaka, Bangladesh.
   </p>
   <p>
-    <strong>I am actively looking for Summer 2026 internship opportunities.</strong>
+    <strong>I am actively looking for Summer 2027 internship opportunities.</strong>
   </p>
 
 portrait_url: /assets/images/photos/reza.jpg
@@ -40,43 +38,49 @@ portrait_caption: >-
   Md Rokonuzzaman Reza
 
 education:
-- name: Louisiana State University
-  logo: /assets/images/badges/LSU.png
-  url: https://www.lsu.edu/eng/cse/index.php
-  position: >-
-    Department of Computer Science <br/>
-    PhD Student
-  location: Baton Rouge, LA
-  date: Aug 2025 - present
-- name: Military Institute of Science and Technology (MIST)
-  logo: /assets/images/badges/MIST.png
-  url: https://mist.ac.bd/
-  position: B.Sc. in Computer Science and Engineering
-  location: Dhaka, Bangladesh
-  date: Jan 2018 - May 2022
+  - name: Louisiana State University
+    logo: /assets/images/badges/LSU.png
+    url: https://www.lsu.edu/eng/cse/index.php
+    position: >-
+      PhD in Computer Science <br/>
+    location: Baton Rouge, LA
+    date: Aug 2025 - Dec 2029
+  - name: Louisiana State University
+    logo: /assets/images/badges/LSU.png
+    url: https://www.lsu.edu/eng/cse/index.php
+    position: >-
+      MSc in Computer Science <br/>
+    location: Baton Rouge, LA
+    date: Aug 2025 - Dec 2026
+  - name: Military Institute of Science and Technology (MIST)
+    logo: /assets/images/badges/MIST.png
+    url: https://mist.ac.bd/
+    position: B.Sc. in Computer Science and Engineering
+    location: Dhaka, Bangladesh
+    date: Jan 2018 - May 2022
 
 experience:
-- name: Frontier Semiconductor
-  logo: /assets/images/badges/FSM.png
-  url: https://frontiersemi.com/
-  position: Software Engineer, R&D
-  location: Milpitas, CA
-  date: Jun 2023 - Jul 2025
-- name: University of Scholars
-  logo: /assets/images/badges/scholars.png
-  url: https://ius.edu.bd/
-  position: Lecturer, CSE
-  location: Dhaka, Bangladesh
-  date: May 2022 - Aug 2023
+  - name: Frontier Semiconductor
+    logo: /assets/images/badges/FSM.png
+    url: https://frontiersemi.com/
+    position: Software Engineer, R&D
+    location: Milpitas, CA
+    date: Jun 2023 - Jul 2025
+  - name: University of Scholars
+    logo: /assets/images/badges/scholars.png
+    url: https://ius.edu.bd/
+    position: Lecturer, CSE
+    location: Dhaka, Bangladesh
+    date: May 2022 - Aug 2023
 
 awards:
-- name: 100+ citations on Google Scholar
-  date: 2025
-- name: MIST research incentive — Springer Book Chapter
-  date: 2025
-- name: Stanford Code In Place — Section Leader
-  date: 2023
-- name: 2nd, Soccer Bot Challenge, Robo-Carnival, BUET
-  date: 2021
-- name: Best Ambassador, IEEE CS BDC Winter Symposium
-  date: 2020
+  - name: 100+ citations on Google Scholar
+    date: 2025
+  - name: MIST research incentive — Springer Book Chapter
+    date: 2025
+  - name: Stanford Code In Place — Section Leader
+    date: 2023
+  - name: 2nd, Soccer Bot Challenge, Robo-Carnival, BUET
+    date: 2021
+  - name: Best Ambassador, IEEE CS BDC Winter Symposium
+    date: 2020
